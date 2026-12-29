@@ -11,3 +11,7 @@ This repository holds the Home Assistant integration (domain `glimt`), which con
 
 - [Glimt](https://github.com/paffy-27/Glimt): display firmware and architecture documentation
 - [glimt-proto](https://github.com/paffy-27/glimt-proto): Protocol Buffers definition shared by the display and the integration
+
+## License
+
+[MIT](LICENSE)
