@@ -7,10 +7,11 @@ This repository holds the Home Assistant integration (domain `glimt`), which con
 > [!NOTE]
 > Glimt is in early development. The integration is not implemented yet, so there is nothing to install.
 
-## Related repositories
+## Protocol
 
-- [Glimt](https://github.com/paffy-27/Glimt): display firmware and architecture documentation
-- [glimt-proto](https://github.com/paffy-27/glimt-proto): Protocol Buffers definition shared by the display and the integration
+The display and the integration share a Protocol Buffers definition: [glimt-proto](https://codefloe.com/paffy/glimt-proto).
+
+The display firmware is not publicly available.
 
 ## License
 
