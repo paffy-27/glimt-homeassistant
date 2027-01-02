@@ -15,4 +15,6 @@ The display firmware is not publicly available.
 
 ## License
 
-[MIT](LICENSE)
+[Apache-2.0](LICENSE)
+
+Copyright 2026 Christian Paffhausen
